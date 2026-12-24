@@ -3,7 +3,7 @@
 
 package:
   name: r-plackettluce
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 7b7d82c9ccc442833e00e113ff22672cc10ea1752fcfc4f1194e1ea97a0116d7
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
